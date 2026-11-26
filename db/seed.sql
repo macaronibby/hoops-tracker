@@ -26,27 +26,19 @@ INSERT INTO workout_entries (
   drill_name,
   shots_made,
   shots_attempted,
-  three_pointers_made,
-  three_pointers_attempted,
-  free_throws_made,
-  free_throws_attempted,
   duration_minutes,
   sort_order
 )
 VALUES
-  (1, 1, 'Corner Three Catch-and-Shoot', 34, 50, 34, 50, NULL, NULL, 20, 1),
-  (2, 1, 'Pull-Up Jumpers Off Dribble', 22, 35, 6, 12, NULL, NULL, 15, 2),
-  (3, 1, 'Game-Speed Free Throws', NULL, NULL, NULL, NULL, 18, 22, 10, 3),
-  (4, 2, 'Two-Ball Pound Dribble & Cone Finishing', 14, 20, NULL, NULL, NULL, NULL, 25, 1)
+  (1, 1, 'Corner Three Catch-and-Shoot', 34, 50, 20, 1),
+  (2, 1, 'Pull-Up Jumpers Off Dribble', 22, 35, 15, 2),
+  (3, 1, 'Game-Speed Free Throws', 18, 22, 10, 3),
+  (4, 2, 'Two-Ball Pound Dribble & Cone Finishing', 14, 20, 25, 1)
 ON DUPLICATE KEY UPDATE
   session_id = VALUES(session_id),
   drill_name = VALUES(drill_name),
   shots_made = VALUES(shots_made),
   shots_attempted = VALUES(shots_attempted),
-  three_pointers_made = VALUES(three_pointers_made),
-  three_pointers_attempted = VALUES(three_pointers_attempted),
-  free_throws_made = VALUES(free_throws_made),
-  free_throws_attempted = VALUES(free_throws_attempted),
   duration_minutes = VALUES(duration_minutes),
   sort_order = VALUES(sort_order);
 

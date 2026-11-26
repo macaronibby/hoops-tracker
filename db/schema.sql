@@ -31,10 +31,6 @@ CREATE TABLE IF NOT EXISTS workout_entries (
   drill_name VARCHAR(120) NOT NULL,
   shots_made INT UNSIGNED NULL,
   shots_attempted INT UNSIGNED NULL,
-  three_pointers_made INT UNSIGNED NULL,
-  three_pointers_attempted INT UNSIGNED NULL,
-  free_throws_made INT UNSIGNED NULL,
-  free_throws_attempted INT UNSIGNED NULL,
   duration_minutes INT UNSIGNED NULL,
   sort_order INT UNSIGNED NOT NULL DEFAULT 0,
   CONSTRAINT fk_entries_session
